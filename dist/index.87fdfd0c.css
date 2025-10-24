@@ -1,0 +1,16 @@
+.ais-RangeSlider .rheostat-tooltip:before {
+  color: #e2a400;
+  content: "$";
+  margin-right: 4px;
+  font-size: .6px;
+}
+
+@media (width <= 899px) {
+  .ais-RangeSlider .rheostat-handle {
+    width: 1.5rem;
+    height: 1.5rem;
+    top: -12px;
+  }
+}
+
+/*# sourceMappingURL=index.87fdfd0c.css.map */
